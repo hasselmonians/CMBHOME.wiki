@@ -1,4 +1,3 @@
-## Installation
 The entire package can be downloaded from GitHub at: https://github.com/wchapman/scaling-lana.git
 
 Once the files have been downloaded from GitHub, you need to add the folder containing +CMBHOME to your MATLAB path. There are a couple of different methods to do this:
