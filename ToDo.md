@@ -1,0 +1,3 @@
+* [ ] Finish documentation
+* [ ] Improve spos, sx, sy...
+* [ ] Publish standards for extensions to Toolbox
