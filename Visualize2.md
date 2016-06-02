@@ -1,5 +1,7 @@
 To perform many first-pass analyses, we have implemented ```root.Visualize2```. This method allows non-programmers to view some basic information about a cell without using the command line at all. 
 
+![](https://raw.githubusercontent.com/wchapman/CMBHOME/gh-pages/images/Visualize2.png)
+
 Setting root.cel can be achieved from the drop-down menu (A), and changing the epoch can be achieved from the appropriate button (B). The desired analyses can be chosen from the tick box menu (C). Once all of this is set, press the update button (D) to generate a figure containing the results from all of the desired analyses.
 
 |Field                      |Description                                   |
