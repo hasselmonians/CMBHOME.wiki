@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/wchapman/CMBHOME/wiki)
-* [Installation](https://github.com/wchapman/CMBHOME/wiki/Importing-Data)
-* [Importing Data](https://github.com/wchapman/CMBHOME/wiki)
+* [Installation](https://github.com/wchapman/CMBHOME/wiki/Installing)
+* [Importing Data](https://github.com/wchapman/CMBHOME/wiki/Importing-Data)
 * [Session State](https://github.com/wchapman/CMBHOME/wiki/Session-State)
 * [Visualize2](https://github.com/wchapman/CMBHOME/wiki/Visualize2)
 * [Tutorials](https://github.com/wchapman/CMBHOME/wiki/Tutorials)
