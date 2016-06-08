@@ -9,4 +9,3 @@
 * [Extensions](https://github.com/wchapman/CMBHOME/wiki/Extensions)
 * [FAQ](https://github.com/wchapman/CMBHOME/wiki/FAQ)
 * [ToDo](https://github.com/wchapman/CMBHOME/wiki/ToDo)
-* [Documentation](https://docs.google.com/document/d/1DG7FjaG9Zbyp1dYm1EomWsOOs8GXEgrNhFPuCSBeK-E/edit?usp=sharing) (external)
