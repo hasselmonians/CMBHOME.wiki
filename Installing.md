@@ -2,7 +2,7 @@
 
 The git repository is located at: https://github.com/wchapman/CMBHOME.git
 
-Method 1) **Via git CL**: CD to the desired location and run `git clone https://github.com/wchapman/CMBHOME.git`
+Method 1) **Via git CL**: cd to the desired location and run `git clone https://github.com/wchapman/CMBHOME.git`
 
 Method 2) **Via github GUI**: Follow directions [here](https://github.com/blog/1127-github-for-windows), using the repository link above.
 
