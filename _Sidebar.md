@@ -1,5 +1,5 @@
 # Navigation
-* [Introduction](https://github.com/wchapman/CMBHOME/wiki)
+* [Overview](https://github.com/wchapman/CMBHOME/wiki)
 * [Installation](https://github.com/wchapman/CMBHOME/wiki/Installing)
 * [Graphical Interface](https://github.com/wchapman/CMBHOME/wiki/Graphical-Visualization)
 * [Importing Data](https://github.com/wchapman/CMBHOME/wiki/Importing-Data)
