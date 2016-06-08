@@ -1,6 +1,7 @@
 # Navigation
 * [Overview](https://github.com/wchapman/CMBHOME/wiki)
 * [Installation](https://github.com/wchapman/CMBHOME/wiki/Installing)
+* [Quick Start](https://github.com/wchapman/CMBHOME/wiki/Quick-Start)
 * [Graphical Interface](https://github.com/wchapman/CMBHOME/wiki/Graphical-Visualization)
 * [Importing Data](https://github.com/wchapman/CMBHOME/wiki/Importing-Data)
 * [Session State](https://github.com/wchapman/CMBHOME/wiki/Session-State)
