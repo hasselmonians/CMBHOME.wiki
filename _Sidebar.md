@@ -1,3 +1,4 @@
+# Navigation
 * [Introduction](https://github.com/wchapman/CMBHOME/wiki)
 * [Installation](https://github.com/wchapman/CMBHOME/wiki/Installing)
 * [Graphical Interface](https://github.com/wchapman/CMBHOME/wiki/Graphical-Visualization)
