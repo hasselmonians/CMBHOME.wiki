@@ -1,4 +1,4 @@
-To perform many first-pass analyses, we have implemented ```root.Visualize2```. This method allows non-programmers to view some basic information about a cell without using the command line at all. 
+To perform many first-pass analyses, we have implemented ```root.Visualize```. This method allows non-programmers to view some basic information about a cell without using the command line at all. 
 
 ![](https://raw.githubusercontent.com/wchapman/CMBHOME/gh-pages/images/Visualize2.png)
 
