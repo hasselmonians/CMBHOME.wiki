@@ -1,10 +1,10 @@
 ## Overview ##
 You can import any desired data from a set of Nx1 vector in MATLAB, if your data is already imported in MATLAB (see `Constructors` below). Alternatively, we have provided scripts for importing from a few special cases of raw ephys recording files (Axona and Neuralynx). Please see the appropriate section below depending on your setup. 
 
-## Neuralynx
-!#TODO 
+## Neuralynx (GUI)
+Running ```CMBHOME.SEEscript``` will start a series of graphical prompts to import a standard Neuralynx dataset. Instructions of what each prompt is looking for can be found in the title bar of the windows that pop up.
 
-## Axona
+## Axona (GUI)
 !#TODO 
 
 ## Constructors ##
