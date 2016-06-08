@@ -5,7 +5,7 @@ a: e-mail: wchapman@bu.edu </center>
 
 
 ## Introduction:
-This documentation for the MATLAB Toolbox, CMBHOME, is meant to be a reference sheet for the standard data structure and its functionatility. For more in depth information about the analysis methods, use the doc function within MATLAB, or view the comment blocks at the top of each .m file included in the Toolbox. Where possible we have also included citations of published work defining the methods for each function.
+This documentation for the MATLAB Toolbox, CMBHOME, is meant to be a reference sheet for the standard data structure and its functionality. For more in depth information about the analysis methods, use the doc function within MATLAB (```doc CMBHOME.Session```), or view the comment blocks at the top of each .m file included in the Toolbox. Where possible we have also included citations of published work defining the methods for each function.
 
 The overall layout of the Toolbox is:
 + ```+CMBHOME```
