@@ -14,7 +14,7 @@ CMBHOME is a MATLAB based toolbox for analysis of electrophysiology and behavior
 
 
 ## Introduction:
-This wiki is intended to provide a higher level introduction to the CMBHOME toolbox, particularly for new users. If you are looking for more involved documentation of the methods used, please either view the code or use the ```doc CMBHOME.Session``` command in MATLAB. Where possible we have also included citations of published work defining the methods for each function.
+This wiki is intended to provide a higher level introduction to the CMBHOME toolbox, particularly for new users. If you are looking for more involved documentation of the methods used or see a full list of methods, please either view the code or use the ```doc CMBHOME.Session```, ```doc CMBHOME.LFP```, ```doc CMBHOME.Spike```, or ```doc CMBHOME.Utils``` command in MATLAB. Where possible we have also included citations of published work defining the methods for each function.
 
 **Design** We make use of Object-Oriented programming -- the most common paradigm of programming for quality software. For someone unfamiliar, the typical analogy is an alarm clock. A clock has parts (minute hand, hour hand), and does things (alarm goes off). The state of the clock is the sum of all of the parts, and the alarm goes off based when a certain state is reached. In object oriented programming you have an object (we typically call ours root, for no particular reason), which has fields (data and internal states), and does things called methods (generates a figure, filters data, etc). This a useful framework, because all relevant data stays in one variable (the clock), and that object has methods built into it that depend on the internal data.
 
