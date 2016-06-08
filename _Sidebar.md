@@ -7,5 +7,4 @@
 * [Tutorials](https://github.com/wchapman/CMBHOME/wiki/Tutorials)
 * [Extensions](https://github.com/wchapman/CMBHOME/wiki/Extensions)
 * [FAQ](https://github.com/wchapman/CMBHOME/wiki/FAQ)
-* [Change Log](https://github.com/wchapman/CMBHOME/wiki/Change-Log)
 * [ToDo](https://github.com/wchapman/CMBHOME/wiki/ToDo)
