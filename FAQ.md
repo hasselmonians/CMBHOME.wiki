@@ -1,2 +1,2 @@
 * I'm having an issue not covered above!
-     * Please feel free to e-mail me at wchapman@bu.edu with a detailed description of your problem and I will try to get back to you as soon as possible.
+     * Feel free to open an Issue on the github. Please write a brief description of the problem, and correctly tag it as a bug, issue, or feature request.
