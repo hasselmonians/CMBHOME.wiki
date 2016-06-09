@@ -6,7 +6,7 @@ Method 1) **Via git CL**: cd to the desired location and run `git clone https://
 
 Method 2) **Via github GUI**: Follow directions [here](https://github.com/blog/1127-github-for-windows), using the repository link above.
 
-Method 3) **Via Zip File**: Open your browser to [here](https://github.com/wchapman/CMBHOME/releases) and download the most recent **stable** release (typically vX.X.0). *Note* This is the most undesirable situation, as it does not allow for automated updates and recommending changes.
+Method 3) **Via Zip File**: Open your browser to [here](https://github.com/wchapman/CMBHOME/releases) and download the most recent **stable** release (typically vX.X.0). **Note** This is the most undesirable situation, as it does not allow for automated updates and recommending changes.
 
 ## Load in MATLAB ##
 Method 1 (CL)) `addpath /path/to/git/CMBHOME`
