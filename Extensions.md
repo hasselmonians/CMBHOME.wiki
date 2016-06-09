@@ -1,7 +1,9 @@
 Extensions are additional packages (whether by us or another group) that use the CMBHOME toolbox to implement a specific analysis. These are separate, rather than integrated into the toolbox, in order to maintain the toolbox as a core set of tools that can be extended as needed. 
 
 # Installing Extensions:
-Extensions should come in a single folder titled the same as the extension name. Inside there will be a single +ExtensionName folder. Install this the same way that you did the CMBHOME base package (```addpath /path/to/git/ExtensionName```). See the extension documentation for implemented methods.
+Extensions should come in a single folder titled the same as the extension name. Inside there will be a single +ExtensionName folder. Install this the same way that you did the CMBHOME base package (```addpath /path/to/git/ExtensionName```). See the extension documentation for implemented methods. For an example, please see: 
+
+**https://github.com/wchapman/CMBHOME/wiki/Tutorial:-Using-an-Extension**
 
 # Designing Extensions:
 If you would like to create an extension, please make sure to follow our package convention:
