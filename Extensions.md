@@ -21,7 +21,9 @@ Such that once your package is added to the path, it would be called as ```Exten
 4) Documentation: Please make the first comment line of each file a 1-line description, such that it shows up in the MATLAB ```doc``` function. Additional information about methods, input arguments, etc may follow as well. Please include citations to relevant papers when possible.
 
 #  List of known analyses tools that use the CMBHOME setup:
+1) Speed Modulation of Single Units: https://github.com/hasselmonians/SpeedMod
 
+2) Speed Modulation of LFP: https://github.com/hasselmonians/SpeedLFP
 
 # Requests:
 If you have an analysis tool that uses the CMBHOME framework that you would like listed here, please let us know. To do so, use the Issues feature of github, and start a feature request. 
