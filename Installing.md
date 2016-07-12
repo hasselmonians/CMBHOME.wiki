@@ -1,6 +1,6 @@
 ## Download ##
 
-The git repository is located at: https://github.com/wchapman/CMBHOME.git
+The git repository is located at: https://github.com/hasselmonians/CMBHOME.git
 
 Method 1) **Via git CL**: cd to the desired location and run `git clone https://github.com/wchapman/CMBHOME.git`
 
