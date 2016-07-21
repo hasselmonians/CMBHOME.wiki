@@ -175,3 +175,16 @@ xlabel('Velocity (cm/s)')
 ylabel('Thetaphase @ cellSpike')
 ```
 ![](https://raw.githubusercontent.com/hasselmonians/CMBHOME/gh-pages/images/SpeedModulationTutorial_06.png)
+
+As a sidenote and general tutorial, if you were interested in an LFP property that's not inherently part of the toolbox (ie; some other frequency band), you can still have the toolbox do the dirty alignment work:
+```matlab
+% Create your property, in this case just a random signal of same sampling frequency as LFP
+myvar = rand(size(root.b_lfp(root.active_lfp).ts);
+% Assign as lfp.myvar:
+root.b_lfp(root.active_lfp).b_mybar = myvar;
+
+% Use spike.i
+cel_inds = root.spike(root.cel(1),root.cel(2)).i_lfp{1};
+cel_lfpmyvar = root.b_lfp.myvar(cel_inds);
+plot(root.cel_vel{1}, cel_lfpmyvar{1});
+```
