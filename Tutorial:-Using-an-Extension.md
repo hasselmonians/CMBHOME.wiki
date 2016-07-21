@@ -140,6 +140,8 @@ A rather good example usage of this lives on its home (github.com/jrclimer.mle_r
 
 
 # Theta Phase Locking
+Finally, we analyzed spiking phase (relative to theta band of the local field potential) as a function of running speed. Because the @LFP structure aligns to the behavioral data (@Session) this is easy to implement:
+
 ```matlab
 vel_dim = (0:5:50);
 [~,wb] = histc(CMBHOME.Utils.ContinuizeEpochs(root.vel), vel_dim);
